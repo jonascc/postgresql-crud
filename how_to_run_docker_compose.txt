@@ -1,0 +1,14 @@
+POSTGRES_DB=mydatabase;
+POSTGRES_USER=myuser;
+POSTGRES_PASSWORD=secret;
+PGDATA=/var/lib/postgresql/data/pgdata
+
+# How to run Docker Compose (first generate the image with Buildpack, bootBuildImage gradle task)
+POSTGRES_DB=mydatabase \
+POSTGRES_USER=myuser \
+POSTGRES_PASSWORD=secret \
+PGDATA=/var/lib/postgresql/data/pgdata \
+docker compose up
+
+
+POSTGRES_DB=mydatabase;POSTGRES_USER=myuser;POSTGRES_PASSWORD=secret;PGDATA=/var/lib/postgresql/data/pgdata
